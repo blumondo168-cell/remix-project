@@ -15,6 +15,8 @@ const OriginWarning = () => {
       (window.location.hostname === 'ethereum.github.io' && window.location.pathname.indexOf('/remix-live-alpha') === 0)
     ) {
       setContent('Welcome to the Remix alpha instance. Please use it to try out latest features. But use preferably https://remix.ethereum.org for any production work.')
+    } else if (window.location.hostname === 'beta.remix.live') {
+      setContent('Welcome to the Remix beta instance. Please use it to try out latest features. But use preferably https://remix.ethereum.org for any production work.')
     } else if (
       window.location.protocol.indexOf('http') === 0 &&
       window.location.hostname !== 'remix.ethereum.org' &&
